@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+  <meta name="description"
+        content="Kuduns - One Billion Records fan database">
+
+  <meta name="theme-color" content="#000000">
+
+  <title>Kuduns — One Billion Records</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header class="header">
+    <div class="brand">
+      <h1>Kuduns</h1>
+      <p>ONE BILLION RECORDS</p>
+    </div>
+  </header>
+
+
+  <main class="container">
+
+    <!-- HERO -->
+    <section class="hero">
+      <h2>Build the Kuduns Fan Community</h2>
+
+      <p>
+        Join the official Kuduns fan records and stay connected
+        with music, releases, events and exclusive updates.
+      </p>
+    </section>
+
+
+    <!-- FAN FORM -->
+    <section class="card">
+
+      <h2>Join the Records</h2>
+
+      <form id="fanForm">
+
+        <div class="form-group">
+          <label for="name">Full Name</label>
+
+          <input
+            type="text"
+            id="name"
+            name="name"
+            placeholder="Enter your full name"
+            required
+            maxlength="100"
+          >
+        </div>
+
+
+        <div class="form-group">
+          <label for="email">Email Address</label>
+
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="you@example.com"
+            required
+          >
+        </div>
+
+
+        <div class="form-group">
+          <label for="phone">Phone Number</label>
+
+          <input
+            type="tel"
+            id="phone"
+            name="phone"
+            placeholder="+1 555 123 4567"
+            required
+          >
+        </div>
+
+
+        <div class="form-group">
+          <label for="country">Country</label>
+
+          <input
+            type="text"
+            id="country"
+            name="country"
+            placeholder="Your country"
+            required
+          >
+        </div>
+
+
+        <div class="consent">
+
+          <input
+            type="checkbox"
+            id="consent"
+            required
+          >
+
+          <label for="consent">
+            I agree to receive communications from Kuduns
+            and understand that I can unsubscribe at any time.
+          </label>
+
+        </div>
+
+
+        <button
+          type="submit"
+          class="primary-button glow-button"
+        >
+          JOIN KUDUNS
+        </button>
+
+      </form>
+
+      <p id="message" class="message"></p>
+
+    </section>
+
+
+    <!-- STATISTICS -->
+    <section class="stats">
+
+      <div class="stat-card">
+        <span id="fanCount">0</span>
+        <p>Fans Registered</p>
+      </div>
+
+      <div class="stat-card">
+        <span>1,000,000,000</span>
+        <p>Records Goal</p>
+      </div>
+
+    </section>
+
+
+    <!-- ADMIN / RECORDS -->
+    <section class="card records-section">
+
+      <div class="records-header">
+
+        <div>
+          <h2>Fan Records</h2>
+          <p>Manage your collected fan information.</p>
+        </div>
+
+        <button
+          id="exportButton"
+          class="secondary-button glow-button"
+        >
+          EXPORT CSV
+        </button>
+
+      </div>
+
+
+      <input
+        type="search"
+        id="searchInput"
+        class="search"
+        placeholder="Search fans..."
+      >
+
+
+      <div class="table-wrapper">
+
+        <table>
+
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Email</th>
+              <th>Phone</th>
+              <th>Country</th>
+              <th>Date</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+
+          <tbody id="fanTableBody"></tbody>
+
+        </table>
+
+      </div>
+
+      <p
+        id="emptyMessage"
+        class="empty-message"
+      >
+        No fan records yet.
+      </p>
+
+    </section>
+
+  </main>
+
+
+  <footer>
+    <p>
+      © <span id="year"></span> Kuduns —
+      One Billion Records
+    </p>
+  </footer>
+
+
+  <script src="script.js"></script>
+
+</body>
+</html>
